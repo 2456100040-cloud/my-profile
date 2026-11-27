@@ -1,0 +1,29 @@
+*{box-sizing:border-box}
+:root{--ink:#2f2933;--pink:#f4c6f7;--pink-dark:#d98fe0;--paper:#fffafd;--muted:#6d6470}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+header{background:linear-gradient(135deg,#f7d5f8,#fceafa);border-bottom:1px solid #edc7ef}
+.wrap{width:min(1000px,92%);margin:auto}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:18px 0}
+.brand{font-weight:800;font-size:1.25rem;color:var(--ink);text-decoration:none}
+nav{display:flex;gap:8px;flex-wrap:wrap}
+nav a{color:var(--ink);text-decoration:none;padding:9px 13px;border-radius:999px;font-weight:600}
+nav a:hover,nav a.active{background:#fff8ff}
+main{padding:42px 0 60px}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center}
+h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.12;margin:0 0 18px}
+h2{margin-top:0;font-size:1.7rem}
+.lead{font-size:1.15rem;color:var(--muted);max-width:620px}
+.btn{display:inline-block;margin-top:14px;background:var(--ink);color:white;text-decoration:none;padding:12px 20px;border-radius:999px;font-weight:700}
+.btn:hover{background:#554956}
+.photo-card{background:white;padding:14px;border:1px solid #f0d9f1;border-radius:24px;box-shadow:0 14px 35px #55375a18}
+.photo-card img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:16px}
+.caption{text-align:center;color:var(--muted);font-size:.9rem;margin:12px 0 0}
+.section{margin-top:42px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{padding:22px;border:1px solid #f0d9f1;background:white;border-radius:18px}
+.card h3{margin:0 0 8px}
+.card p{margin:0;color:var(--muted)}
+.page-intro{max-width:720px;margin-bottom:28px}
+.list{padding-left:20px}
+footer{border-top:1px solid #f0d9f1;padding:22px 0;color:var(--muted);font-size:.9rem}
+@media(max-width:720px){.topbar{align-items:flex-start;flex-direction:column}.hero{grid-template-columns:1fr}.photo-card{max-width:420px;margin:auto}.cards{grid-template-columns:1fr}main{padding-top:28px}}
